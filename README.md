@@ -11,6 +11,7 @@
 | Fail | Keterangan |
 |---|---|
 | `Minit_Mesyuarat_Pengurusan_Bil3_2026_10Dis2026.docx` | Minit mesyuarat rasmi (A4, Arial), termasuk ringkasan keputusan (6.0), senarai tindakan (7.0) dan perkara yang memerlukan pengesahan (8.0) |
+| `Ringkasan_Minit_Mesyuarat_Bil3_2026_10Dis2026.docx` | Ringkasan minit 2 halaman: kehadiran, keputusan utama, tindakan susulan dan perkara memerlukan pengesahan |
 | `transkrip/transkrip_automatik_20261210_151212.txt` | Transkrip automatik mentah rakaman, dengan cap masa, untuk rujukan semasa menyemak minit |
 
 Sumber: folder Google Drive "Minit Mesyuarat Permas Kali 3" (1 fail audio: `20261210_151212.aac`).
