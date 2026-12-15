@@ -2,7 +2,9 @@
 
 - **Tarikh mesyuarat:** 10 Disember 2026 (Khamis)
 - **Pengerusi:** Mohd Abiddin Bin Ahmad
-- **Pencatat minit:** Izzat
+- **Pencatat minit:** Muhammad Izzat Bin Ahamad Murad
+- **Masa:** 3.00 petang – 5.30 petang
+- **Tempat:** Academy & Pusat Rawatan & Komplimentari Pak Su Den
 - **Status:** Draf untuk Semakan
 
 ## Kandungan
